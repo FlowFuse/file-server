@@ -1,3 +1,14 @@
+#### 3.4.0: Release
+
+ - Bump @aws-sdk/client-s3 from 3.1186.0 to 3.1190.0 (#377)
+ - Bump semver (#379)
+ - Bump @fastify/helmet from 13.0.2 to 13.2.1 (#375)
+ - Bump @aws-sdk/client-s3 from 3.1183.0 to 3.1186.0 (#374)
+ - Bump JS-DevTools/npm-publish from 4.1.5 to 4.1.6 (#372)
+ - Bump actions/setup-node from 7.1.0 to 7.2.0 (#373)
+ - Bump @aws-sdk/client-s3 from 3.1176.0 to 3.1183.0 (#370)
+ - Bump cross-spawn from 7.0.6 to 7.1.2 (#371)
+
 #### 3.3.2: Release
 
  - Bump @aws-sdk/client-s3 from 3.1170.0 to 3.1176.0 (#368)
