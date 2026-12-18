@@ -1,3 +1,6 @@
+#### 3.4.1: Release
+
+
 #### 3.4.0: Release
 
  - Bump @aws-sdk/client-s3 from 3.1186.0 to 3.1190.0 (#377)
